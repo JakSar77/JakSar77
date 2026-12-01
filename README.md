@@ -39,4 +39,4 @@ Websites I have built for clients are listed at [jakubsarm.eu/reference](https:/
 
 ---
 
-🇨🇿 **Hledáte web pro živnost nebo malou firmu?** Napište mi dvě věty přes [jakubsarm.eu/kontakt](https://jakubsarm.eu/kontakt). Odpovídám do 24 hodin v pracovní dny.
+**Hledáte web pro živnost nebo malou firmu?** Napište mi dvě věty přes [jakubsarm.eu/kontakt](https://jakubsarm.eu/kontakt). Odpovídám do 24 hodin v pracovní dny.
