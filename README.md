@@ -1,27 +1,42 @@
-<h1 align="center">Ahoj 👋, jmenuji se Jakub Šarm</h1>
-<h3 align="center">Jsem mladý programátor, který rád programuje webové aplikace.</h3>
+### Hi, I'm Jakub 👋
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=jaksar77&label=Profile%20views&color=0e75b6&style=flat" alt="jaksar77" /> </p>
+Web developer from western Bohemia, Czechia. I build websites for tradespeople and small businesses in the Karlovy Vary and Plzeň regions, and I understand the servers they run on, not just how they look.
 
-<p align="left"> <a href="https://twitter.com/jakub_sarm" target="blank"><img src="https://img.shields.io/twitter/follow/jakub_sarm?logo=twitter&style=for-the-badge" alt="jakub_sarm" /></a> </p>
+I work on my own, not as an agency: whoever writes to me deals with me, from the first message until the passwords are handed over. I register the domain and the hosting in the client's name, the price is agreed in writing before I start, and a website is paid for once.
 
-- 🔭 Aktuálně pracuji na [WPCloud.cz](https://wpcloud.cz)
+### Open source
 
-- 🌱 Aktuálně pracuji s **Angularerm a PHP**
+<a href="https://github.com/JakSar77/image-optimalization"><img src="https://raw.githubusercontent.com/JakSar77/image-optimalization/main/dist/wp-assets/banner-772x250.png" width="600" alt="Image Optimalization: JPG, PNG and GIF converted to WebP and AVIF"></a>
 
-- 👨‍💻 Můj osobní web [https://jakubsarm.eu/](https://jakubsarm.eu/)
+**[Image Optimalization](https://github.com/JakSar77/image-optimalization)** is a free WordPress plugin that converts JPG, PNG and GIF images to WebP and AVIF on your own server and gives every browser the best format it supports. Measured on 18 photos, the WebP copies came out about half the size of the JPGs and the AVIF copies about a quarter. No cloud, no API key, no image limit.
 
-- 📫 Kde můžete napsat **Sarm@jakubsarm.eu**
+### What else I work on
 
-- ⚡ Uplně nepotřebná informace **Život by byl mnohem snazší, kdybychom k němu měli zdrojové kódy.**
+| Project | What it is | My part |
+|---|---|---|
+| [WPCloud.cz](https://wpcloud.cz/) | An app for managing websites and servers | Programming |
+| [Paříme.cz](https://parime.cz/) | Game server hosting | CTO: I built the admin and run the servers |
+| [CrystalRP.eu](https://crystalrp.eu/) | A game server | Website, administration, SEO |
+| [Autoserviska.cz](https://autoserviska.cz/) | An online service book that keeps track of car inspections and other dates | My own project |
+| [JakNaMlhovky.cz](https://jaknamlhovky.cz/) | A guide to fog lights | Together with a colleague |
 
-<h3 align="left">Sociální sítě:</h3>
-<p align="left">
-<a href="https://instagram.com/jakubsarm" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="jakubsarm" height="30" width="40" /></a>
-<a href="https://fb.com/jakubsarm" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="jakubsarm" height="30" width="40" /></a>
-<a href="https://twitter.com/jakub_sarm" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="jakub_sarm" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/jakub-%c5%a1arm-629b02186" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="jakub-%c5%a1arm-629b02186" height="30" width="40" /></a>
-</p>
+Websites I have built for clients are listed at [jakubsarm.eu/reference](https://jakubsarm.eu/reference).
 
-<h3 align="left">Programovací jazyky a nástroje:</h3>
-<p align="left"> <a href="https://angular.io" target="_blank" rel="noreferrer"> <img src="https://angular.io/assets/images/logos/angular/angular.svg" alt="angular" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> </p>
+### Day to day
+
+![PHP](https://img.shields.io/badge/PHP-777BB4?logo=php&logoColor=white)
+![WordPress](https://img.shields.io/badge/WordPress-21759B?logo=wordpress&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
+![HTML](https://img.shields.io/badge/HTML-E34F26?logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-1572B6?logo=css&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black)
+![Nginx](https://img.shields.io/badge/Nginx-009639?logo=nginx&logoColor=white)
+![Apache](https://img.shields.io/badge/Apache-D22128?logo=apache&logoColor=white)
+
+### Find me
+
+🌐 [jakubsarm.eu](https://jakubsarm.eu/) · 📷 [Instagram](https://www.instagram.com/jakubsarm/)
+
+---
+
+🇨🇿 **Hledáte web pro živnost nebo malou firmu?** Napište mi dvě věty přes [jakubsarm.eu/kontakt](https://jakubsarm.eu/kontakt). Odpovídám do 24 hodin v pracovní dny.
