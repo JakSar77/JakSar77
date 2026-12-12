@@ -6,9 +6,9 @@ I work on my own, not as an agency: whoever writes to me deals with me, from the
 
 ### Open source
 
-<a href="https://github.com/JakSar77/image-optimalization"><img src="https://raw.githubusercontent.com/JakSar77/image-optimalization/main/dist/wp-assets/banner-772x250.png" width="600" alt="Image Optimalization: JPG, PNG and GIF converted to WebP and AVIF"></a>
+<a href="https://github.com/JakSar77/webp-avif-converter"><img src="https://raw.githubusercontent.com/JakSar77/webp-avif-converter/main/dist/wp-assets/banner-772x250.png" width="600" alt="JakSar WebP &amp; AVIF Converter: JPG, PNG and GIF converted to WebP and AVIF"></a>
 
-**[Image Optimalization](https://github.com/JakSar77/image-optimalization)** is a free WordPress plugin that converts JPG, PNG and GIF images to WebP and AVIF on your own server and gives every browser the best format it supports. Measured on 18 photos, the WebP copies came out about half the size of the JPGs and the AVIF copies about a quarter. No cloud, no API key, no image limit.
+**[JakSar WebP & AVIF Converter](https://github.com/JakSar77/webp-avif-converter)** is a free WordPress plugin that converts JPG, PNG and GIF images to WebP and AVIF on your own server and gives every browser the best format it supports. Measured on 18 photos, the WebP copies came out about half the size of the JPGs and the AVIF copies about a quarter. No cloud, no API key, no image limit.
 
 ### What else I work on
 
