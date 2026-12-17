@@ -10,6 +10,10 @@ I work on my own, not as an agency: whoever writes to me deals with me, from the
 
 **[JakSar WebP & AVIF Converter](https://github.com/JakSar77/webp-avif-converter)** is a free WordPress plugin that converts JPG, PNG and GIF images to WebP and AVIF on your own server and gives every browser the best format it supports. Measured on 18 photos, the WebP copies came out about half the size of the JPGs and the AVIF copies about a quarter. No cloud, no API key, no image limit.
 
+<a href="https://github.com/JakSar77/paste-images"><img src="https://raw.githubusercontent.com/JakSar77/paste-images/main/dist/wp-assets/banner-772x250.png" width="600" alt="JakSar Paste Images: a screenshot pasted with Ctrl+V into WordPress"></a>
+
+**[JakSar Paste Images](https://github.com/JakSar77/paste-images)** is a free WordPress plugin: press Ctrl+V and a screenshot or copied image is in your post, page or Media Library, in the classic editor too. Before the upload it gets a readable name and alt text, is scaled down, and can be cropped, marked and blurred. Everything happens in your browser, and nothing is sent anywhere but your own site.
+
 ### What else I work on
 
 | Project | What it is | My part |
